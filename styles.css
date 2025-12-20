@@ -340,6 +340,12 @@ footer {
     font-size: 0.9em;
 }
 
+footer a {
+            text-decoration: none;
+            color: yellow;
+            font-weight: 600;
+        }
+
 /* --- RESPONSIVE DESIGN BÁSICO --- */
 @media (max-width: 768px) {
     .navbar {
@@ -367,4 +373,5 @@ footer {
     .container {
         padding: 30px 15px;
     }
+
 }
